@@ -1,4 +1,4 @@
-# Trial Chamber Practice Map v1.0
+# Trial Chamber Practice Map v1.1
 
 This is a Minecraft practice map for Trial Chambers aimed at Draftout. It is intended for use in Java Edition version **26.3.**
 
